@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* weird way that doesnt support animation */
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-background {
+    display: flex;
+    width: 5rem;
+    height: 2.5rem;
+    background-color: white;
+    
+    border: 2px solid gray;
+    border-radius: 2.5rem;
+    box-sizing: unset;
+}
+
+.circle {
+    height: 2.5rem;
+    width: 2.5rem;
+    background-color: rgb(209, 255, 209);
+    border-radius: 50%;
+    border: 2px solid violet;
+}
+
+.button-active {
+    justify-content: right;
+}
+
+.html-background {
+    background-color: black;
+    transition: background-color 0.3s ease;
+}
